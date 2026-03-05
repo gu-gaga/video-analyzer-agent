@@ -1,0 +1,22 @@
+[package]
+  cjc-version = "1.0.3"
+  name = "agent"
+  description = "AI Video Analyzer - CLI Tool"
+  version = "1.0.0"
+  target-dir = ""
+  src-dir = "src"
+  output-type = "executable"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = ""
+  package-configuration = {}
+  main-file = "app_cli.cj"
+
+[dependencies]
+httpclient4cj = { path = "D:/Cangjie/Code/agent/httpclient4cj" }
+upload4cj = { path = "D:/Cangjie/Code/agent/upload4cj" }
+
+[target.x86_64-w64-mingw32]
+# 系统架构和 OS 信息
+  [target.x86_64-w64-mingw32.bin-dependencies]
+    path-option = ["D:/Cangjie/Code/agent/cangjie-stdx-windows-x64-1.0.0.1/dynamic/stdx"] # stdx 路径根据实际情况配置

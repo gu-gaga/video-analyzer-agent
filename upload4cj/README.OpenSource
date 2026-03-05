@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "commons-fileupload",
+        "License": " Apache-2.0 license ",
+        "License File": " LICENSE ",
+        "Version Number": " v1.5 ",
+        "Owner": "Apache",
+        "Upstream URL": "https://github.com/apache/commons-fileupload.git",
+        "Description": "Apache Commons FileUpload is a robust, high-performance, file upload capability to your servlets and web applications"
+    }
+]
